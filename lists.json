@@ -1,0 +1,147 @@
+{
+    "user":  "visoire",
+    "lists":  [
+                  {
+                      "slug":  "ai-agents",
+                      "name":  "🤖 AI \u0026 Agents",
+                      "repos":  [
+                                    "amosblomqvist/learnharness",
+                                    "cheaper-inference/OmniRoute",
+                                    "debpalash/VoiceStudio",
+                                    "janestreet/agent_skills",
+                                    "kaankiziltug/logo-design-skill",
+                                    "lbjlaq/Antigravity-Manager",
+                                    "leonvanzyl/agentic-coding-starter-kit",
+                                    "MODSetter/SurfSense",
+                                    "mscode-pl/agent-skills",
+                                    "pingdotgg/t3code",
+                                    "sumitttt4/Glyph-Skill",
+                                    "togg53192-cmd/jailbreaks",
+                                    "visoire/workcraft-ai"
+                                ]
+                  },
+                  {
+                      "slug":  "backend-apis",
+                      "name":  "⚙️ Backend \u0026 APIs",
+                      "repos":  [
+                                    "better-auth/better-auth",
+                                    "electric-sql/pglite",
+                                    "mscode-pl/email-lint",
+                                    "mscode-pl/feed-lint",
+                                    "mscode-pl/laravel-react-email",
+                                    "mscode-pl/vocative",
+                                    "tiagozip/cap",
+                                    "yoeven/next-image-processing-api"
+                                ]
+                  },
+                  {
+                      "slug":  "docs-learning",
+                      "name":  "📚 Docs \u0026 Learning",
+                      "repos":  [
+                                    "fesch/Structorizer.Desktop",
+                                    "fuma-nama/fumadocs",
+                                    "mintlify/docs",
+                                    "mintlify/starter",
+                                    "moodle/moodle",
+                                    "nilbuild/developer-roadmap",
+                                    "thonny/thonny",
+                                    "Vaibh37/Studyos",
+                                    "visoire/docs",
+                                    "visoire/structorizer",
+                                    "visoire/thonny"
+                                ]
+                  },
+                  {
+                      "slug":  "frontend-ui",
+                      "name":  "🎨 Frontend \u0026 UI",
+                      "repos":  [
+                                    "arhamkhnz/next-shadcn-admin-dashboard",
+                                    "brijr/components",
+                                    "DontFretBrett/cinematic-deck-playbook",
+                                    "maybepratikk/paper-mirror",
+                                    "mscode-pl/badges",
+                                    "Nexvyn/atelier",
+                                    "shadcn-ui/ui"
+                                ]
+                  },
+                  {
+                      "slug":  "fullstack",
+                      "name":  "🧱 Fullstack",
+                      "repos":  [
+                                    "maticzav/nookies",
+                                    "upstash/jstack",
+                                    "vercel/next.js"
+                                ]
+                  },
+                  {
+                      "slug":  "my-projects",
+                      "name":  "🧑‍💻 My Projects",
+                      "repos":  [
+                                    "visoire/apicraft",
+                                    "visoire/bw-flasher-app",
+                                    "visoire/bw-flasher-web",
+                                    "visoire/docs",
+                                    "visoire/drawcraft",
+                                    "visoire/goodnotes-converter",
+                                    "visoire/opencraft-ide",
+                                    "visoire/sessionswitch",
+                                    "visoire/structorizer",
+                                    "visoire/thonny",
+                                    "visoire/visoire",
+                                    "visoire/workcraft",
+                                    "visoire/workcraft-ai",
+                                    "visoire/xiaomi"
+                                ]
+                  },
+                  {
+                      "slug":  "notes-drawing-office",
+                      "name":  "📝 Notes, Drawing \u0026 Office",
+                      "repos":  [
+                                    "Alyx-Labs/papercraft",
+                                    "DukeDuneMessiah/Kritzel",
+                                    "excalidraw/excalidraw",
+                                    "lukemxlr/learnharness",
+                                    "owaisazmal/OwlLuna",
+                                    "storytold/deckcraft",
+                                    "v3ndettaaa/veditor",
+                                    "visoire/drawcraft",
+                                    "visoire/goodnotes-converter",
+                                    "visoire/opencraft-ide",
+                                    "visoire/workcraft"
+                                ]
+                  },
+                  {
+                      "slug":  "self-hosted",
+                      "name":  "🏠 Self-hosted",
+                      "repos":  [
+                                    "C4illin/ConvertX",
+                                    "coollabsio/coolify",
+                                    "jonasbove/craftcloud",
+                                    "openemr/openemr",
+                                    "usetuff/tuff"
+                                ]
+                  },
+                  {
+                      "slug":  "tools-misc",
+                      "name":  "🛠️ Tools \u0026 Misc",
+                      "repos":  [
+                                    "erkamyaman/rust-anything",
+                                    "NeoTech/Camcraft",
+                                    "replicraft/remade",
+                                    "sumitttt4/ihateppt",
+                                    "sumitttt4/sumit-pfp",
+                                    "TKZ700/InkFall",
+                                    "visoire/apicraft",
+                                    "visoire/bw-flasher-app",
+                                    "visoire/bw-flasher-web",
+                                    "visoire/sessionswitch",
+                                    "visoire/visoire",
+                                    "visoire/xiaomi",
+                                    "Xittered/xitter"
+                                ]
+                  }
+              ],
+    "unsorted":  [
+
+                 ]
+}
